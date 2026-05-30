@@ -1,0 +1,14 @@
+@"
+# Python / Flask
+backend/__pycache__/
+backend/*.pyc
+backend/venv/
+backend/.env
+backend/instance/
+
+# Node / Next.js
+frontend/node_modules/
+frontend/.next/
+frontend/.env
+frontend/.env.local
+"@ | Out-File -FilePath "C:\projet_bda\.gitignore" -Encoding utf8
